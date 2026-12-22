@@ -1,0 +1,16 @@
+exception_type,why_it_happens,control,kind,owner,how_often,act_when,query
+Settlement never reached the bank,Nobody compares gateway settlements with bank deposits,Match every settlement to a deposit,Detect,Finance,Weekly,A settlement is missing after 7 days,q10
+Bank received less than the settlement,Reserves and bank charges are not reviewed,Match every settlement to a deposit,Detect,Finance,Weekly,Any gap above $1,q10
+Lesson taught with no credit left,The booking page does not check the balance,Block booking at zero credits. Offer the next package instead,Prevent,Product,Every booking,Any lesson beyond the balance,q11
+Chargeback not posted to the ledger,The gateway sends the event but the order stays Paid,"On a chargeback, change the order status and pause lessons",Prevent,Payments,Every event,Any chargeback with a lesson after it,q17
+Refund requested after the 15-day limit,The refund form does not show the purchase date,Block the form after day 15. A manager can approve exceptions,Prevent,Support,Every refund,Exceptions above 5% of refunds,q13
+Refund paid for lessons already taught,Agents type the number of lessons by hand,Calculate the refund in the system,Prevent,Support,Every refund,Any manual amount,q13
+7.5% platform fee not withheld,Agents type the amount by hand,Calculate the refund in the system,Prevent,Support,Every refund,Any manual amount,q13
+"Order marked paid, no money captured",The order is marked paid before the gateway confirms,Mark an order paid only on the gateway's confirmation,Prevent,Payments,Every order,Any paid order without a charge after 1 hour,q01
+Charged the USD figure in local currency,"One checkout path skips conversion for CAD, AUD and SGD",Compare the charge with the order amount at checkout,Prevent,Payments,Every order,A gap above 0.5%,q16
+"Money captured, no order created",The page closed before the order was saved,Create the order from the gateway's event. Refund orphans within 2 days,Detect,Payments,Daily,Any charge without an order after 1 day,q03
+Customer charged twice,A second click or a retry creates a second charge,Send one payment key per order,Prevent,Payments,Every order,Two equal charges within 10 minutes,q03
+International fee charged on a US card,The gateway changed its card classification in November,Recalculate every fee from the contract,Detect,Finance,Monthly,Effective fee above contract by 0.05 points,q08
+Tutor paid for a lesson the tutor missed,Payroll reads the booking instead of the result,Pay only completed lessons and student no-shows,Prevent,Tutor operations,Every payroll,Any pay line on a missed lesson,q15
+Same lesson paid twice to the tutor,A late correction is added again the next month,One pay line per lesson ID,Prevent,Tutor operations,Every payroll,Any repeated lesson ID,q15
+New pay rate used before its start date,"Payroll uses today's rate, not the rate on the lesson date",Look up the rate by lesson date,Prevent,Tutor operations,Every payroll,Any rate that differs from the rate table,q15

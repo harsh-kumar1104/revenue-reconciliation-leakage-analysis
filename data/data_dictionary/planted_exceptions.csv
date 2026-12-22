@@ -1,0 +1,16 @@
+exception,count,value_usd
+7.5% platform fee not withheld,84,1553.57
+bank received less than the settlement,4,3505.35
+chargeback not posted to the ledger,51,14716.3
+charged the USD figure in local currency,30,2334.15
+customer charged twice,22,5068.09
+international fee charged on a US card,517,2078.98
+lesson taught with no credit left,635,18831.69
+"money captured, no order created",52,11823.24
+new pay rate used before its start date,881,2063.35
+"order marked paid, no money captured",39,10868.8
+refund paid for lessons already taught,44,1515.77
+refund requested after the 15-day limit,57,12646.11
+same lesson paid twice to the tutor,134,2855.6
+settlement never reached the bank,2,17725.28
+tutor paid for a lesson the tutor missed,302,6241.37

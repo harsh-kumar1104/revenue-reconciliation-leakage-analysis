@@ -1,0 +1,7 @@
+defect,rows_injected
+gateway: exact duplicate rows (report exported twice),38
+lessons: exact duplicate rows,332
+orders: amount stored with thousands separators,25
+orders: exact duplicate rows,64
+orders: gateway reference in lower case or with spaces,179
+orders: gateway reference missing,92
