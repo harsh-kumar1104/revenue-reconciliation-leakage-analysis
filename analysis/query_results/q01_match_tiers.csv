@@ -1,0 +1,5 @@
+match_tier,orders,orders_pct,value_usd
+1 Exact reference,8856,96.63,2357862.19
+2 Reference after clean-up,178,1.94,45785.29
+"3 Amount, currency and time",92,1.00,25481.19
+,39,0.43,10868.80

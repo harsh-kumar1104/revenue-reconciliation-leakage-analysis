@@ -1,0 +1,16 @@
+exception_type,introduced,found,count_gap,introduced_usd,found_usd,value_gap_usd
+Lesson taught with no credit left,635,635,0,18831.69,18832.12,0.43
+Settlement never reached the bank,2,2,0,17725.28,17702.59,-22.69
+Chargeback not posted to the ledger,51,51,0,14716.3,14682.73,-33.57
+Refund requested after the 15-day limit,57,57,0,12646.11,12646.11,0.0
+"Money captured, no order created",52,52,0,11823.24,11823.22,-0.02
+"Order marked paid, no money captured",39,39,0,10868.8,10868.8,0.0
+Tutor paid for a lesson the tutor missed,302,302,0,6241.37,6241.37,0.0
+Customer charged twice,22,22,0,5068.09,5068.09,0.0
+Bank received less than the settlement,4,4,0,3505.35,3504.78,-0.57
+Same lesson paid twice to the tutor,134,134,0,2855.6,2855.6,0.0
+Charged the USD figure in local currency,30,30,0,2334.15,2334.15,0.0
+International fee charged on a US card,517,518,1,2078.98,2083.38,4.4
+New pay rate used before its start date,881,881,0,2063.35,2063.35,0.0
+7.5% platform fee not withheld,84,84,0,1553.57,1553.59,0.02
+Refund paid for lessons already taught,44,44,0,1515.77,1515.78,0.01

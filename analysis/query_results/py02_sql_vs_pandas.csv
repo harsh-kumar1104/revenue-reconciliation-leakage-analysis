@@ -1,0 +1,35 @@
+kpi,sql,pandas,match
+"Order marked paid, no money captured: cases",39.0,39.0,True
+"Order marked paid, no money captured: USD",10868.8,10868.8,True
+Charged the USD figure in local currency: cases,30.0,30.0,True
+Charged the USD figure in local currency: USD,2334.15,2334.15,True
+Customer charged twice: cases,22.0,22.0,True
+Customer charged twice: USD,5068.09,5068.09,True
+"Money captured, no order created: cases",52.0,52.0,True
+"Money captured, no order created: USD",11823.22,11823.22,True
+Chargeback not posted to the ledger: cases,51.0,51.0,True
+Chargeback not posted to the ledger: USD,14682.73,14682.73,True
+International fee charged on a US card: cases,518.0,518.0,True
+International fee charged on a US card: USD,2083.38,2083.38,True
+Settlement never reached the bank: cases,2.0,2.0,True
+Settlement never reached the bank: USD,17702.59,17702.59,True
+Bank received less than the settlement: cases,4.0,4.0,True
+Bank received less than the settlement: USD,3504.78,3504.78,True
+Lesson taught with no credit left: cases,635.0,635.0,True
+Lesson taught with no credit left: USD,18832.12,18832.12,True
+Refund requested after the 15-day limit: cases,57.0,57.0,True
+Refund requested after the 15-day limit: USD,12646.11,12646.11,True
+Refund paid for lessons already taught: cases,44.0,44.0,True
+Refund paid for lessons already taught: USD,1515.78,1515.78,True
+7.5% platform fee not withheld: cases,84.0,84.0,True
+7.5% platform fee not withheld: USD,1553.59,1553.59,True
+Tutor paid for a lesson the tutor missed: cases,302.0,302.0,True
+Tutor paid for a lesson the tutor missed: USD,6241.37,6241.37,True
+Same lesson paid twice to the tutor: cases,134.0,134.0,True
+Same lesson paid twice to the tutor: USD,2855.6,2855.6,True
+New pay rate used before its start date: cases,881.0,881.0,True
+New pay rate used before its start date: USD,2063.35,2063.35,True
+deferred revenue at the end of 2025-06,290274.52,290274.52,True
+deferred revenue at the end of 2025-09,375529.1,375529.1,True
+deferred revenue at the end of 2025-12,338475.7,338475.7,True
+deferred revenue at the end of 2026-03,388631.9,388631.9,True

@@ -1,0 +1,5 @@
+outcome,refunds,share_pct,refunded_usd,overpaid_usd
+Correct,228,55.2,55485.30,0
+7.5% platform fee not withheld,84,20.3,20713.69,1553.59
+Refund requested after the 15-day limit,57,13.8,12646.11,12646.11
+Refund paid for lessons already taught,44,10.7,10330.21,1515.78

@@ -1,0 +1,16 @@
+exception_type,first_seen,months_with_cases,cases,value_usd,repeated_usd,repeated_pct,second_half_annualised_usd
+Lesson taught with no credit left,2025-04,12,635,18832.12,18809.74,99.9,22968.92
+Settlement never reached the bank,2025-06,1,2,17702.59,,0.0,
+Chargeback not posted to the ledger,2025-04,11,51,14682.73,14252.89,97.1,13169.62
+Refund requested after the 15-day limit,2025-05,11,57,12646.11,11515.59,91.1,14181.90
+"Money captured, no order created",2025-04,12,52,11823.22,11393.59,96.4,10190.38
+"Order marked paid, no money captured",2025-04,12,39,10868.80,10063.81,92.6,6719.36
+Tutor paid for a lesson the tutor missed,2025-04,12,302,6241.37,5916.41,94.8,7520.86
+Customer charged twice,2025-04,9,22,5068.09,4949.41,97.7,6381.26
+Bank received less than the settlement,2025-08,3,4,3504.78,2005.67,57.2,3163.68
+Same lesson paid twice to the tutor,2025-05,11,134,2855.60,2685.50,94.0,3572.60
+Charged the USD figure in local currency,2025-04,11,30,2334.15,2071.71,88.8,3148.50
+International fee charged on a US card,2025-11,5,518,2083.38,1725.34,82.8,4166.76
+New pay rate used before its start date,2025-04,11,881,2063.35,2054.61,99.6,1827.70
+7.5% platform fee not withheld,2025-04,12,84,1553.59,1462.50,94.1,1769.84
+Refund paid for lessons already taught,2025-04,12,44,1515.78,1490.93,98.4,1528.38

@@ -1,0 +1,16 @@
+n,check_name,expected,actual,result
+1,Unique raw orders = clean orders,9165,9165,PASS
+2,Unique raw gateway rows = clean rows,9664,9664,PASS
+3,Orders matched + orders without money = all orders,9165,9165,PASS
+4,Charges matched + double charges + charges without an order = all charges,9200,9200,PASS
+5,Net = amount - fee on every gateway row,0,0,PASS
+6,Refunds in the ledger = refunds at the gateway,413,413,PASS
+7,Deposits without a settlement,0,0,PASS
+8,Unmapped lesson statuses,0,0,PASS
+9,Lessons without a package,0,0,PASS
+10,Pay lines without a lesson,0,0,PASS
+11,Taught lessons without a pay line,0,0,PASS
+12,Deferred revenue: monthly roll-forward = sum of every order (cents),38863190,38863190,PASS
+13,Orders that owe a negative number of lessons,0,0,PASS
+14,Exceptions with a value of zero or less,0,0,PASS
+15,Exceptions dated outside the financial year,0,0,PASS

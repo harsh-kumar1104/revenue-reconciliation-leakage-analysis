@@ -1,0 +1,7 @@
+settlement_id,gateway,currency,txns,settlement_usd,bank_usd,missing_usd,problem,last_payment,days_open_at_year_end
+PO-ST-USD-2025W25,Stripe,USD,59,12707.00,0.00,12707.00,Never arrived,2025-06-22,282
+PO-ST-CAD-2025W23,Stripe,CAD,16,4995.59,0.00,4995.59,Never arrived,2025-06-07,297
+PO-ST-USD-2025W44,Stripe,USD,105,23847.85,22266.01,1581.84,Short,2025-11-02,149
+PO-ST-USD-2025W31,Stripe,USD,73,19608.41,18262.77,1345.64,Short,2025-08-03,240
+PO-PY-USD-2025W38,PayPal,USD,31,8553.31,8129.48,423.83,Short,2025-09-21,191
+PO-ST-CAD-2025W35,Stripe,CAD,20,4935.86,4782.40,153.47,Short,2025-08-31,212

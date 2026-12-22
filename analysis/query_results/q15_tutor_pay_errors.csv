@@ -1,0 +1,4 @@
+exception_type,cases,overpaid_usd,tutors,out_of,out_of_what
+Tutor paid for a lesson the tutor missed,302,6241.37,262,3594,lessons the tutor missed
+Same lesson paid twice to the tutor,134,2855.60,123,74163,payable lessons
+New pay rate used before its start date,881,2063.35,271,2961,lessons in the 45 days before a rate change

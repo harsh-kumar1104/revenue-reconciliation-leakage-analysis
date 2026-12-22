@@ -1,0 +1,14 @@
+n,step,usd
+1,Sales in the order system,2439997.47
+2,Orders with no money captured,-10868.80
+3,Charged the USD figure in local currency,-2334.15
+4,Customers charged twice,5068.09
+5,Money captured with no order,11823.22
+6,Refunds,-99153.32
+7,Chargebacks,-14682.74
+8,Gateway fees,-93515.99
+9,Settlements missing or short,-21207.37
+10,On its way to the bank on 31 March,-38056.43
+11,Expected in the bank,2177069.98
+12,Received in the bank by 31 March,2177069.85
+13,Unexplained difference (currency rounding),-0.13

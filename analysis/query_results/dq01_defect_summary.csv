@@ -1,0 +1,7 @@
+n,table_name,defect,affected,treatment
+1,orders,Exact duplicate rows,64,Keep one row
+2,orders,Gateway reference in lower case or with spaces,179,Match on a cleaned key
+3,orders,Gateway reference missing,92,"Match on amount, currency and time"
+4,orders,Amount with thousands separators,25,"Remove commas, cast to number"
+5,gateway_transactions,Exact duplicate rows,38,Keep one row
+6,lessons,Exact duplicate rows,332,Keep one row

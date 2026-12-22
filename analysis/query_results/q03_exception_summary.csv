@@ -1,0 +1,16 @@
+value_rank,exception_type,area,direction,cases,value_usd,avg_usd,pct_of_sales
+1,Lesson taught with no credit left,Lessons to credits,Money not received,635,18832.12,29.66,0.772
+2,Settlement never reached the bank,Gateway to bank,Money not received,2,17702.59,8851.30,0.726
+3,Chargeback not posted to the ledger,Orders to gateway,Money not received,51,14682.73,287.90,0.602
+4,Refund requested after the 15-day limit,Refunds,Overpaid by us,57,12646.11,221.86,0.518
+5,"Money captured, no order created",Orders to gateway,We owe a customer,52,11823.22,227.37,0.485
+6,"Order marked paid, no money captured",Orders to gateway,Money not received,39,10868.80,278.69,0.445
+7,Tutor paid for a lesson the tutor missed,Tutor pay,Overpaid by us,302,6241.37,20.67,0.256
+8,Customer charged twice,Orders to gateway,We owe a customer,22,5068.09,230.37,0.208
+9,Bank received less than the settlement,Gateway to bank,Money not received,4,3504.78,876.20,0.144
+10,Same lesson paid twice to the tutor,Tutor pay,Overpaid by us,134,2855.60,21.31,0.117
+11,Charged the USD figure in local currency,Orders to gateway,Money not received,30,2334.15,77.81,0.096
+12,International fee charged on a US card,Gateway fees,Overpaid by us,518,2083.38,4.02,0.085
+13,New pay rate used before its start date,Tutor pay,Overpaid by us,881,2063.35,2.34,0.085
+14,7.5% platform fee not withheld,Refunds,Overpaid by us,84,1553.59,18.50,0.064
+15,Refund paid for lessons already taught,Refunds,Overpaid by us,44,1515.78,34.45,0.062

@@ -1,0 +1,6 @@
+gateway,card_region,charges,charged_usd,fees_usd,effective_fee_pct,contract_pct,contract_fixed_usd
+Stripe,domestic,3975,1082405.21,34665.62,3.20,2.90,0.3
+Stripe,international,2706,756767.55,34109.58,4.51,4.40,0.3
+PayPal,domestic,1123,308801.77,11327.45,3.67,3.49,0.49
+PayPal,international,761,212816.11,10992.40,5.17,4.99,0.49
+Razorpay,domestic,635,82895.04,1657.90,2.00,2.00,0
